@@ -1,0 +1,3 @@
+﻿$schema: https://cordis.js.org/schemas/patch.json
+name: "@dsh-plugin/wedding-photo-editor"
+service: weddingPhotoEditor

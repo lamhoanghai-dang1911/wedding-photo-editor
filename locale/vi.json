@@ -1,0 +1,13 @@
+﻿{
+  "plugin": {
+    "name": "Chỉnh ảnh Tiệc Cưới",
+    "description": "Bộ lọc và công cụ tinh chỉnh màu sắc dành riêng cho hình ảnh tiệc cưới lãng mạn."
+  },
+  "presets": {
+    "warmRomance": "Ấm Áp Lãng Mạn",
+    "brightAiry": "Trong Trẻo Tươi Sáng",
+    "vintageFilm": "Cổ Điển Hoài Nhiệm",
+    "moodyDramatic": "Nghệ Thuật Kịch Tính",
+    "classicBW": "Đen Trắng Sang Trọng"
+  }
+}

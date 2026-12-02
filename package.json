@@ -1,0 +1,21 @@
+﻿{
+  "name": "@dsh-plugin/wedding-photo-editor",
+  "version": "1.0.0",
+  "description": "Plugin chỉnh sửa & lọc màu ảnh đám cưới chuyên nghiệp cho DeepSeek Harness",
+  "main": "index.js",
+  "client": "client.js",
+  "dsh": {
+    "displayName": "Wedding Photo Editor (Chỉnh ảnh đám cưới)",
+    "kind": "host-client",
+    "description": "Bộ công cụ chỉnh màu, bộ lọc preset lãng mạn và xem trước Trước/Sau dành riêng cho ảnh tiệc cưới."
+  },
+  "keywords": [
+    "dsh-plugin",
+    "wedding-photo",
+    "image-editing",
+    "color-grading",
+    "preset"
+  ],
+  "author": "DeepSeek Harness",
+  "license": "MIT"
+}
